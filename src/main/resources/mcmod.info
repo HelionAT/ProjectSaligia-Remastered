@@ -1,0 +1,16 @@
+[
+{
+  "modid": "saligia",
+  "name": "ProjectSaligia-Remastered",
+  "description": "拔刀剑附属模组：炼金重铸计划-七罪新约1.12移植版本",
+  "version": "1.0",
+  "mcversion": "1.12",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["Helion"],
+  "credits": "感谢dinzeer大佬的授权",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
