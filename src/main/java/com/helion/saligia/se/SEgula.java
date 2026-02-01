@@ -44,7 +44,6 @@ public class SEgula implements ISpecialEffect {
                     break;
                 FoodStats foodStats = player.getFoodStats();
                 foodStats.addStats(2, 0.5f);
-                player.attackTargetEntityWithCurrentItem(event.target);
                 break;
         }
     }

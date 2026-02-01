@@ -68,10 +68,10 @@ public class CommonProxy {
                         "RNR",
                         "BIB",
                         '#', ItemStack.EMPTY,
-                        Character.valueOf('I'), Items.IRON_INGOT,
-                        Character.valueOf('R'), Items.REDSTONE,
-                        Character.valueOf('N'), new ItemStack((Item)SlashBlade.bladeNamed),
-                        Character.valueOf('B'), Blocks.OBSIDIAN });
+                        'I', Items.IRON_INGOT,
+                        'R', Items.REDSTONE,
+                        'N', new ItemStack((Item)SlashBlade.bladeNamed),
+                        'B', Blocks.OBSIDIAN });
 
         GameRegistry.addShapedRecipe(
                 new ResourceLocation("saligia", "saligiaex"),
@@ -94,8 +94,6 @@ public class CommonProxy {
 
     }
 
-    public void postInit(FMLPostInitializationEvent event) {
-        InitEventBus.post(new LoadEvent.PostInitEvent(event));
+    public void postInit(FMLPostInitializationEvent event){
     }
-
 }

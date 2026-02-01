@@ -38,8 +38,4 @@ public class Saligia
         MinecraftForge.EVENT_BUS.register(livingDropsHandler);
     }
 
-    @Mod.EventHandler
-    public void postInit(FMLPostInitializationEvent event) {
-        proxy.postInit(event);
-    }
 }
